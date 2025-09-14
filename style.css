@@ -1,0 +1,126 @@
+@import url('http://bit.ly/4nO0IQf');
+@import url('https://bit.ly/40yAlU9');
+body{
+    background-color: antiquewhite;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+  font-family: "Ubuntu", sans-serif;
+  font-size: 10px;
+
+}
+nav ul{
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+  background-color: black;
+  height: 80px;
+}
+.brand img{
+  height: 55px;
+  color:white;
+  padding:0 3px;
+  font-size: 10px;
+}
+.brand{
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+}
+
+nav ul li{
+  height: 23px;
+  color:white;
+  padding:0 5px;
+  font-size: 1.2rem;
+}
+#cntr{
+  display: flex;
+  align-items: center;
+}
+.container{
+  min-height: 70vh;
+  background-color: black;
+  color:white;
+  font-family: "Varela Round", sans-serif;
+  display: flex;
+  margin:20px -1px 41px 48px;
+  width:90%;
+  border-radius: 12px;
+  background-image: url(images/bg.jpg);
+  background-size: cover;
+}
+.bottom{
+  position:sticky;
+  bottom:0px;
+  height: 100px;
+  background-color: black;
+  color:white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.ic{
+  font-size: 24px;
+  color:white;
+  cursor:pointer;
+}
+.icons{
+  margin-top:10px;
+}
+
+#progress{
+  width: 80vw;
+  cursor: pointer;
+}
+
+.songItem{
+  height: 50px;
+  width:39vw;
+  background-color:white;
+  color:black;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 20px;
+}
+
+.songItem img{
+  height: 44px;
+  border-radius: 50%;
+}
+
+.timestamp{
+  margin-left:100px;
+}
+.songItemcontainer{
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+}
+.timestamp i{
+  cursor:pointer;
+}
+.clk{
+  cursor:pointer;
+}
+
+.songinfo{
+  margin-left: -83vw;
+  position: relative;
+  left:10vw;
+  font-family: "Varela Round", sans-serif;
+}
+.songinfo img{
+  opacity: 0;
+  transition: opacity 0.3s ease-in;
+}
+/* #masterplay{
+  cursor:pointer;
+} */
+
